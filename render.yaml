@@ -1,5 +1,5 @@
 services:
-  - type: worker
+  - type: web
     name: black-russia-monitor
     runtime: python
     plan: free
